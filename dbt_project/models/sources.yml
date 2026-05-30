@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: main
+    tables:
+      - name: silver_transacciones
+        columns:
+          - name: id
+            tests:
+              - unique
+              - not_null

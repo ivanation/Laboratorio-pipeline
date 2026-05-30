@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: marts_ventas_diarias
+    columns:
+      - name: fecha
+        tests:
+          - unique
+          - not_null
+      - name: total_transacciones
+        tests:
+          - not_null
+      - name: total_ventas
+        tests:
+          - not_null

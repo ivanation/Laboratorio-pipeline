@@ -1,0 +1,28 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
+.env
+utils/.env
+
+# Base de datos local (DuckDB)
+*.duckdb
+*.duckdb.wal
+
+# Directorios de dbt (Archivos generados automáticamente)
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/.user.yml

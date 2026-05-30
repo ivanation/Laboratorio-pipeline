@@ -1,0 +1,5 @@
+name: 'lab_dbt'
+version: '1.0'
+config-version: 2
+profile: 'lab_duckdb'
+model-paths: ["models"]
